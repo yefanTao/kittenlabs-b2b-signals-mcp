@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "kittenlabs-b2b-signals": {
+      "url": "https://mcp.apify.com/?tools=kittenlabs/ats-unified-jobs,kittenlabs/ats-hiring-changes,kittenlabs/sec-edgar-filing-events",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

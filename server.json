@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.yefanTao/kittenlabs-b2b-signals-mcp",
+  "title": "KittenLabs B2B Signals MCP (ATS Jobs, Hiring Velocity & SEC EDGAR)",
+  "description": "Use this when AI agents need live Greenhouse/Lever/Ashby jobs, 2-snapshot-verified hiring velocity diffs, or structured SEC EDGAR 8-K/10-K/Form D filing events with <=2KB mcp_summary outputs.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/yefanTao/kittenlabs-b2b-signals-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/kittenlabs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=kittenlabs/ats-unified-jobs,kittenlabs/ats-hiring-changes,kittenlabs/sec-edgar-filing-events",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <APIFY_TOKEN> from https://console.apify.com/settings/integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
