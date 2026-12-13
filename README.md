@@ -94,6 +94,12 @@ kittenlabs-b2b-signals-mcp
 - [NVIDIA, Apple & Microsoft SEC 8-K/10-K/10-Q Filings](https://apify.com/kittenlabs/sec-edgar-filing-events/examples/nvidia-apple-microsoft-sec-filings)
 - [Big Tech Executive Changes (SEC 8-K Item 5.02)](https://apify.com/kittenlabs/sec-edgar-filing-events/examples/big-tech-executive-changes-8k-502)
 
+## Glama MCP Server
+
+[![KittenLabs B2B Signals MCP Server](https://glama.ai/mcp/servers/yefanTao/kittenlabs-b2b-signals-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yefanTao/kittenlabs-b2b-signals-mcp)
+
+View [KittenLabs B2B Signals MCP Server on Glama](https://glama.ai/mcp/servers/yefanTao/kittenlabs-b2b-signals-mcp) to browse the server's tools, inspect its quality score, or test it online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
